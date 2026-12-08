@@ -1,0 +1,7 @@
+page,raw_rows,raw_sessions,raw_engagement_pct,high_suspicion_rows,high_suspicion_sessions,high_suspicion_share_pct,remaining_sessions_strict,engagement_pct_strict,review_rows,review_sessions,remaining_sessions_broad,engagement_pct_broad
+Homepage,20399,5579781,56.25,0,0,0.0,5579781,56.25,0,0,5579781,56.25
+Radio,8255,8715808,24.33,23,2747902,31.53,5967906,31.16,82,5550424,3165384,34.7
+Press releases,5175,492373,49.72,5,12114,2.46,480259,50.79,14,33411,458962,52.42
+Product of USA,383,22116,51.47,0,0,0.0,22116,51.47,1,1792,20324,54.44
+Grants and loans,1563,375691,75.23,2,194,0.05,375497,75.26,3,277,375414,75.28
+Veterans,128,10334,63.7,0,0,0.0,10334,63.7,0,0,10334,63.7

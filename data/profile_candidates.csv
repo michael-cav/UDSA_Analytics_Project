@@ -1,0 +1,31 @@
+scenario,page,device,test_rows,test_sessions,observed_engagement_pct,predicted_engagement_pct_cap200
+All extracted detailed records,Homepage,mobile,1203,263675,60.81,55.5
+All extracted detailed records,Homepage,desktop,2418,542201,57.7,46.52
+All extracted detailed records,Homepage,tablet,112,5830,75.99,69.62
+All extracted detailed records,Radio,mobile,105,10331,29.21,30.75
+All extracted detailed records,Radio,desktop,1247,925085,16.89,39.14
+All extracted detailed records,Press releases,mobile,181,13403,70.83,57.18
+All extracted detailed records,Press releases,desktop,714,75604,50.56,44.6
+All extracted detailed records,Press releases,tablet,20,350,76.0,68.01
+All extracted detailed records,Product of USA,mobile,28,1640,50.91,53.36
+All extracted detailed records,Product of USA,desktop,37,2728,76.5,51.16
+All extracted detailed records,Grants and loans,mobile,116,41447,72.51,75.0
+All extracted detailed records,Grants and loans,desktop,142,27804,82.36,74.08
+All extracted detailed records,Grants and loans,tablet,44,1270,60.63,83.66
+All extracted detailed records,Veterans,mobile,11,376,63.3,68.47
+All extracted detailed records,Veterans,desktop,10,196,50.0,64.85
+High-suspicion rows excluded,Homepage,mobile,1203,263675,60.81,55.45
+High-suspicion rows excluded,Homepage,desktop,2418,542201,57.7,46.53
+High-suspicion rows excluded,Homepage,tablet,112,5830,75.99,70.1
+High-suspicion rows excluded,Radio,mobile,105,10331,29.21,30.8
+High-suspicion rows excluded,Radio,desktop,1243,713813,21.7,39.43
+High-suspicion rows excluded,Press releases,mobile,181,13403,70.83,57.36
+High-suspicion rows excluded,Press releases,desktop,714,75604,50.56,44.78
+High-suspicion rows excluded,Press releases,tablet,20,350,76.0,68.67
+High-suspicion rows excluded,Product of USA,mobile,28,1640,50.91,53.43
+High-suspicion rows excluded,Product of USA,desktop,37,2728,76.5,51.28
+High-suspicion rows excluded,Grants and loans,mobile,116,41447,72.51,75.09
+High-suspicion rows excluded,Grants and loans,desktop,142,27804,82.36,74.23
+High-suspicion rows excluded,Grants and loans,tablet,44,1270,60.63,84.03
+High-suspicion rows excluded,Veterans,mobile,11,376,63.3,68.1
+High-suspicion rows excluded,Veterans,desktop,10,196,50.0,64.56

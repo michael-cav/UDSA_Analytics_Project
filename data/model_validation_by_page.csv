@@ -1,0 +1,13 @@
+scenario,page,n_rows,sessions,engagement_actual_pct,mae_percentage_points_unweighted,mae_percentage_points_cap200,mae_percentage_points_session_weighted,logloss_cap200,mean_predicted_pct
+All extracted detailed records,Homepage,3735,811734,58.84,37.084,26.153,12.381,0.63251,49.24
+All extracted detailed records,Radio,1353,935430,17.02,34.352,25.176,25.899,0.64337,38.69
+All extracted detailed records,Press releases,916,89371,53.71,35.881,23.513,19.084,0.59501,47.48
+All extracted detailed records,Product of USA,68,4410,67.21,39.376,28.6,28.46,0.6961,52.14
+All extracted detailed records,Grants and loans,302,70521,76.18,29.239,12.708,9.721,0.56843,74.95
+All extracted detailed records,Veterans,21,572,58.74,32.919,24.561,24.561,0.68032,67.23
+High-suspicion rows excluded,Homepage,3735,811734,58.84,37.1,26.145,12.339,0.6325,49.24
+High-suspicion rows excluded,Radio,1349,724158,21.8,34.389,25.158,24.463,0.64558,38.97
+High-suspicion rows excluded,Press releases,916,89371,53.71,35.864,23.488,19.034,0.59489,47.67
+High-suspicion rows excluded,Product of USA,68,4410,67.21,39.34,28.543,28.399,0.6953,52.24
+High-suspicion rows excluded,Grants and loans,302,70521,76.18,29.232,12.672,9.687,0.5686,75.08
+High-suspicion rows excluded,Veterans,21,572,58.74,32.903,24.409,24.409,0.67924,66.89

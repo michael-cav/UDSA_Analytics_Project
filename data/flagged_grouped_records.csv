@@ -1,0 +1,101 @@
+page,source_sheet,source_excel_row,month,day,country,path,device,sessions,engaged_sessions,average_session_duration_seconds,bounce_rate,bot_screening_label,high_suspicion,review_flag
+Radio,2,10,7,24,Singapore,/about-usda/news/radio,desktop,894320,115742,3.95590721328076,0.870581000089453,High suspicion,1,1
+Radio,2,11,7,25,Singapore,/about-usda/news/radio,desktop,392387,52273,3.97987441745113,0.866782028966301,High suspicion,1,1
+Radio,2,12,8,2,Singapore,/about-usda/news/radio,desktop,239361,102198,3.53407501491471,0.573038214245428,Review,0,1
+Radio,2,13,8,3,Singapore,/about-usda/news/radio,desktop,211120,119659,0.979748136112065,0.433218075028419,Review,0,1
+Radio,2,14,7,31,Singapore,/about-usda/news/radio,desktop,209258,109741,4.38054451164574,0.475570826443911,Review,0,1
+Radio,2,15,7,26,Singapore,/about-usda/news/radio,desktop,196992,27324,3.88526900524368,0.861293859649122,High suspicion,1,1
+Radio,2,16,7,24,Vietnam,/about-usda/news/radio,desktop,177586,24810,8.68644375134483,0.860293041118106,High suspicion,1,1
+Radio,2,17,8,1,Singapore,/about-usda/news/radio,desktop,149762,83056,4.41800453825008,0.445413389244267,Review,0,1
+Radio,2,18,8,18,United States,/about-usda/news/radio,desktop,144858,222,0.229188023423962,0.998467464689558,High suspicion,1,1
+Radio,2,19,8,20,United States,/about-usda/news/radio,desktop,123507,167,0.233482531226726,0.998647849919437,High suspicion,1,1
+Radio,2,20,8,17,United States,/about-usda/news/radio,desktop,98350,625,1.0498101168972,0.993645144890696,High suspicion,1,1
+Radio,2,21,4,27,China,/about-usda/news/radio,desktop,91780,3778,48.6047263846129,0.958836347788189,Review,0,1
+Radio,2,22,7,29,Singapore,/about-usda/news/radio,desktop,88543,51384,8.08947842994248,0.419671797883514,Review,0,1
+Radio,2,23,8,10,Singapore,/about-usda/news/radio,desktop,78930,47244,0.00307617907741106,0.401444317749904,Review,0,1
+Radio,2,24,7,25,Vietnam,/about-usda/news/radio,desktop,76513,11724,8.80908828719334,0.846771136930979,High suspicion,1,1
+Radio,2,25,7,27,Singapore,/about-usda/news/radio,desktop,75068,18587,5.11439436023235,0.752397825971119,High suspicion,1,1
+Radio,2,26,4,26,China,/about-usda/news/radio,desktop,78722,3542,54.1056808451684,0.955006224435354,Review,0,1
+Radio,2,27,7,14,China,/about-usda/news/radio,desktop,66914,486,0.541349226701404,0.992736945930597,High suspicion,1,1
+Radio,2,28,8,19,United States,/about-usda/news/radio,desktop,65970,69,0.516443058051404,0.998954070031832,High suspicion,1,1
+Radio,2,29,8,16,United States,/about-usda/news/radio,desktop,56829,389,4.35255194641608,0.99315490330641,High suspicion,1,1
+Radio,2,30,6,17,China,/about-usda/news/radio,desktop,53204,2292,31.445814918437,0.956920532290805,Review,0,1
+Radio,2,31,6,16,China,/about-usda/news/radio,desktop,51801,2153,27.4809048941632,0.958437095808961,Review,0,1
+Radio,2,32,6,13,China,/about-usda/news/radio,desktop,51745,2375,30.2929550490031,0.954101845588945,Review,0,1
+Radio,2,33,6,18,China,/about-usda/news/radio,desktop,50231,2584,42.1576847547017,0.948557663594194,Review,0,1
+Radio,2,34,7,19,China,/about-usda/news/radio,desktop,47397,264,0.582714158958838,0.994430027216912,High suspicion,1,1
+Radio,2,35,8,4,Singapore,/about-usda/news/radio,desktop,47133,31755,0.00694899975711534,0.326268219718668,Review,0,1
+Radio,2,36,7,28,Singapore,/about-usda/news/radio,desktop,45619,12613,4.5370184914072,0.723514325171529,Review,0,1
+Radio,2,37,6,14,China,/about-usda/news/radio,desktop,46744,1778,23.4320799923575,0.961963032688687,Review,0,1
+Radio,2,38,6,23,China,/about-usda/news/radio,desktop,45966,2042,32.2709824949845,0.95557586041857,Review,0,1
+Radio,2,39,8,11,Singapore,/about-usda/news/radio,desktop,43507,25490,0.0193518357279047,0.414117268485531,Review,0,1
+Radio,2,40,5,31,China,/about-usda/news/radio,desktop,44313,2514,21.5923071391794,0.943267212781802,Review,0,1
+Radio,2,41,6,15,China,/about-usda/news/radio,desktop,43771,2042,27.8743983472632,0.953348107194261,Review,0,1
+Radio,2,42,8,15,United States,/about-usda/news/radio,desktop,46216,1445,27.6762826714351,0.968733771853903,Review,0,1
+Radio,2,43,7,26,Vietnam,/about-usda/news/radio,desktop,41396,6057,8.531530949178,0.853681515122234,High suspicion,1,1
+Radio,2,44,8,14,United States,/about-usda/news/radio,desktop,41479,97,0.334961340535909,0.997661467248487,High suspicion,1,1
+Radio,2,45,6,21,China,/about-usda/news/radio,desktop,43119,1861,32.7663513606641,0.956840371993784,Review,0,1
+Radio,2,46,5,1,China,/about-usda/news/radio,desktop,41188,1070,20.6322829717079,0.974021559677576,Review,0,1
+Radio,2,47,6,8,Singapore,/about-usda/news/radio,desktop,40104,25602,0.0129097863433573,0.361609814482345,Review,0,1
+Radio,2,48,7,16,China,/about-usda/news/radio,desktop,40132,208,0.692060538837391,0.994817103558257,High suspicion,1,1
+Radio,2,49,5,8,China,/about-usda/news/radio,desktop,41049,1389,23.8740775427107,0.96616239128846,Review,0,1
+Radio,2,50,5,26,China,/about-usda/news/radio,desktop,39965,2098,19.0604227046985,0.9475040660578,Review,0,1
+Radio,2,51,5,9,China,/about-usda/news/radio,desktop,39076,1222,26.397849647403,0.968727607738765,Review,0,1
+Radio,2,52,6,19,China,/about-usda/news/radio,desktop,40049,1320,24.7346021211184,0.967040375539963,Review,0,1
+Radio,2,53,6,22,China,/about-usda/news/radio,desktop,40104,1486,28.3266555110547,0.962946339517255,Review,0,1
+Radio,2,54,5,10,China,/about-usda/news/radio,desktop,38909,1070,23.5691182047032,0.972499935747513,Review,0,1
+Radio,2,55,4,30,China,/about-usda/news/radio,desktop,38784,1459,24.4891821180918,0.962381394389438,Review,0,1
+Radio,2,56,5,11,China,/about-usda/news/radio,desktop,37631,1042,19.0129091933686,0.972310063511466,Review,0,1
+Radio,2,57,6,7,Singapore,/about-usda/news/radio,desktop,36520,23282,0.0301902800470161,0.362486308871851,Review,0,1
+Radio,2,58,5,23,China,/about-usda/news/radio,desktop,36187,2084,23.7452983475638,0.942410257827396,Review,0,1
+Radio,2,59,6,6,China,/about-usda/news/radio,desktop,36520,1125,20.3647336621565,0.969194961664841,Review,0,1
+Radio,2,60,6,9,China,/about-usda/news/radio,desktop,36423,1389,30.4647636668253,0.961864755786179,Review,0,1
+Radio,2,61,6,5,China,/about-usda/news/radio,desktop,36326,1195,29.79510967899,0.967103452072895,Review,0,1
+Radio,2,62,5,24,China,/about-usda/news/radio,desktop,35992,1611,21.3693139710502,0.955240053345187,Review,0,1
+Radio,2,63,6,2,China,/about-usda/news/radio,desktop,35034,1236,22.5236286311429,0.964719986299023,Review,0,1
+Radio,2,64,7,30,Singapore,/about-usda/news/radio,desktop,33742,16614,6.66082803737534,0.507616620235907,Review,0,1
+Radio,2,65,6,25,China,/about-usda/news/radio,desktop,32770,306,0.435161486580607,0.990662191028379,High suspicion,1,1
+Radio,2,66,6,4,China,/about-usda/news/radio,desktop,33770,1167,28.3869638784241,0.965442700621853,Review,0,1
+Radio,2,67,5,3,China,/about-usda/news/radio,desktop,31561,917,24.0586315285727,0.970945153829092,Review,0,1
+Radio,2,68,5,28,China,/about-usda/news/radio,desktop,32381,3320,44.438391443782,0.897470739013619,Review,0,1
+Radio,2,69,8,11,China,/about-usda/news/radio,desktop,30714,722,0.573774998244475,0.976492804584228,High suspicion,1,1
+Radio,2,70,8,2,China,/about-usda/news/radio,desktop,30533,111,0.286597493557735,0.996364589133069,High suspicion,1,1
+Radio,2,71,5,7,China,/about-usda/news/radio,desktop,30922,931,18.2048488129313,0.969891986288079,Review,0,1
+Radio,2,72,6,27,China,/about-usda/news/radio,desktop,29686,278,0.632283708992341,0.990635316310718,High suspicion,1,1
+Radio,2,73,7,17,China,/about-usda/news/radio,desktop,29297,139,0.390225878293392,0.995255486909922,High suspicion,1,1
+Radio,2,74,8,1,China,/about-usda/news/radio,desktop,28852,125,0.337077370906695,0.995667544710938,High suspicion,1,1
+Radio,2,75,6,24,China,/about-usda/news/radio,desktop,26352,306,0.527634202444079,0.988387978142076,High suspicion,1,1
+Radio,2,76,7,31,Vietnam,/about-usda/news/radio,desktop,26143,12197,12.6760123139965,0.533450636881765,Review,0,1
+Radio,2,77,6,20,China,/about-usda/news/radio,desktop,26935,667,16.4527657645442,0.975236680898459,Review,0,1
+Radio,2,78,6,6,Singapore,/about-usda/news/radio,desktop,25907,15919,0.0222282405521019,0.38553286756475,Review,0,1
+Radio,2,79,8,3,Vietnam,/about-usda/news/radio,desktop,25879,13113,13.3677195118967,0.493295722400401,Review,0,1
+Radio,2,80,8,2,Vietnam,/about-usda/news/radio,desktop,25046,8890,10.8739459766648,0.645053102291783,Review,0,1
+Radio,2,81,6,3,China,/about-usda/news/radio,desktop,25310,528,14.5232942852593,0.979138680363492,Review,0,1
+Radio,2,82,5,12,China,/about-usda/news/radio,desktop,26532,1472,49.1256948623885,0.94451982511684,Review,0,1
+Radio,2,84,4,25,China,/about-usda/news/radio,desktop,24657,625,18.1528008347712,0.974652228576063,Review,0,1
+Radio,2,230,10,9,Brazil,/about-usda/news/radio,mobile,5195,861,154.362267560677,0.834263715110683,Review,0,1
+Radio,2,234,10,9,United States,/about-usda/news/radio,mobile,4556,917,134.522902599208,0.798726953467954,Review,0,1
+Radio,2,353,10,8,United States,/about-usda/news/radio,mobile,2514,278,70.2500516719595,0.889419252187748,Review,0,1
+Radio,2,367,10,8,Brazil,/about-usda/news/radio,mobile,2903,361,73.5679879708891,0.875645883568722,Review,0,1
+Radio,2,368,12,3,United States,/about-usda/news/radio,mobile,1931,167,47.9358370508147,0.913516312791299,Review,0,1
+Radio,2,405,1,19,United States,/about-usda/news/radio,mobile,2348,486,82.8666733100269,0.793015332197615,Review,0,1
+Radio,2,458,1,20,United States,/about-usda/news/radio,mobile,2000,319,131.530917243651,0.8405,Review,0,1
+Radio,2,464,12,3,India,/about-usda/news/radio,mobile,1584,111,29.427370532955,0.929924242424242,Review,0,1
+Press releases,3,10,3,17,United States,/about-usda/news/press-releases,desktop,5265,1014,12.5769116036026,0.807407407407407,Review,0,1
+Press releases,3,11,3,16,United States,/about-usda/news/press-releases,desktop,4584,847,22.1104710857977,0.81522687609075,Review,0,1
+Press releases,3,12,2,19,United States,/about-usda/news/press-releases,desktop,4001,333,5.8955408235423,0.916770807298175,High suspicion,1,1
+Press releases,3,13,9,27,United States,/about-usda/news/press-releases,desktop,3126,361,4.5233133637901,0.884516954574536,High suspicion,1,1
+Press releases,3,15,3,16,India,/about-usda/news/press-releases,desktop,2945,181,41.9987785002442,0.938539898132427,Review,0,1
+Press releases,3,18,3,16,Germany,/about-usda/news/press-releases,desktop,2195,56,3.13486417611776,0.974487471526195,High suspicion,1,1
+Press releases,3,22,9,27,Guatemala,/about-usda/news/press-releases,desktop,1542,28,1.34530603521865,0.981841763942931,High suspicion,1,1
+Press releases,3,26,9,28,United States,/about-usda/news/press-releases,desktop,1320,208,21.3592621813501,0.842424242424242,Review,0,1
+Press releases,3,27,3,15,India,/about-usda/news/press-releases,desktop,1667,306,66.8096922348198,0.816436712657468,Review,0,1
+Press releases,3,28,3,16,Poland,/about-usda/news/press-releases,desktop,1667,125,63.1100399111128,0.925014997000599,Review,0,1
+Press releases,3,35,3,16,Netherlands,/about-usda/news/press-releases,desktop,1445,153,111.635728302614,0.894117647058823,Review,0,1
+Press releases,3,36,3,15,United States,/about-usda/news/press-releases,desktop,1334,292,123.211710560084,0.781109445277361,Review,0,1
+Press releases,3,41,3,16,Lithuania,/about-usda/news/press-releases,desktop,1250,83,0.0,0.9336,High suspicion,1,1
+Press releases,3,57,3,15,Netherlands,/about-usda/news/press-releases,desktop,1070,208,83.2172151550485,0.805607476635514,Review,0,1
+Product of USA,4,10,3,24,United States,/usa,mobile,1792,319,18.0384806930839,0.821986607142857,Review,0,1
+Grants and loans,5,169,6,10,United States,/farming-and-ranching/financial-resources-farmers-and-ranchers/grants-and-loans,tablet,111,14,1.43288194814955,0.873873873873873,High suspicion,1,1
+Grants and loans,5,198,6,8,United States,/farming-and-ranching/financial-resources-farmers-and-ranchers/grants-and-loans,tablet,83,14,58.3826429865325,0.831325301204819,Review,0,1
+Grants and loans,5,246,5,21,United States,/farming-and-ranching/financial-resources-farmers-and-ranchers/grants-and-loans,tablet,83,0,0.0,1.0,High suspicion,1,1

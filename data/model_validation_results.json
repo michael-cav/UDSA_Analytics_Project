@@ -1,0 +1,68 @@
+{
+  "warnings": [
+    "Radio detailed records do not reconcile with exported summary; model uses detailed rows only.",
+    "Month/day lack reliable calendar year; held-out date-group validation is not chronological.",
+    "Suspicion flags are not verified bots; screen is a sensitivity scenario.",
+    "Session duration, bounce, views/session, engaged sessions and related outcome-derived variables are NOT model predictors.",
+    "Aggregated rows cannot support individual user claims or prove task completion.",
+    "Models are predictive associations, not causal effects."
+  ],
+  "models": [
+    {
+      "scenario": "All extracted detailed records",
+      "train_rows": 29508,
+      "test_rows": 6395,
+      "train_date_groups": 299,
+      "test_date_groups": 66,
+      "baseline": {
+        "n_rows": 6395,
+        "sessions": 1912038,
+        "engagement_actual_pct": 38.8,
+        "mae_percentage_points_unweighted": 39.912,
+        "mae_percentage_points_cap200": 30.992,
+        "mae_percentage_points_session_weighted": 28.535,
+        "logloss_cap200": 0.69239
+      },
+      "model": {
+        "n_rows": 6395,
+        "sessions": 1912038,
+        "engagement_actual_pct": 38.8,
+        "mae_percentage_points_unweighted": 35.974,
+        "mae_percentage_points_cap200": 24.425,
+        "mae_percentage_points_session_weighted": 19.25,
+        "logloss_cap200": 0.62543
+      },
+      "train_total_sessions": 13284065,
+      "test_total_sessions": 1912038,
+      "flagged_sessions_removed": null
+    },
+    {
+      "scenario": "High-suspicion rows excluded",
+      "train_rows": 29482,
+      "test_rows": 6391,
+      "train_date_groups": 299,
+      "test_date_groups": 66,
+      "baseline": {
+        "n_rows": 6391,
+        "sessions": 1700766,
+        "engagement_actual_pct": 43.54,
+        "mae_percentage_points_unweighted": 39.886,
+        "mae_percentage_points_cap200": 30.945,
+        "mae_percentage_points_session_weighted": 26.222,
+        "logloss_cap200": 0.69247
+      },
+      "model": {
+        "n_rows": 6391,
+        "sessions": 1700766,
+        "engagement_actual_pct": 43.54,
+        "mae_percentage_points_unweighted": 35.989,
+        "mae_percentage_points_cap200": 24.407,
+        "mae_percentage_points_session_weighted": 17.789,
+        "logloss_cap200": 0.62599
+      },
+      "train_total_sessions": 10735127,
+      "test_total_sessions": 1700766,
+      "flagged_sessions_removed": 2760210
+    }
+  ]
+}

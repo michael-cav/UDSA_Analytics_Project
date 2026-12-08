@@ -1,0 +1,9 @@
+scenario,predictor,permutation_mae_increase_pp,range_min_pp,range_max_pp
+All extracted detailed records,Page,2.788,2.713,2.86
+All extracted detailed records,Device,0.153,0.074,0.224
+All extracted detailed records,Geography,5.504,5.377,5.595
+All extracted detailed records,Month,0.224,0.115,0.326
+High-suspicion rows excluded,Page,2.746,2.69,2.84
+High-suspicion rows excluded,Device,0.186,0.102,0.247
+High-suspicion rows excluded,Geography,5.419,5.072,5.672
+High-suspicion rows excluded,Month,0.216,0.091,0.323

@@ -1,0 +1,22 @@
+page,device,n_rows,p99_sessions,p995_sessions,p999_sessions
+Grants and loans,desktop,716,736.0,775.9,904.96
+Grants and loans,mobile,612,958.0,1000.0,1099.95
+Grants and loans,smart tv,1,14.0,14.0,14.0
+Grants and loans,tablet,234,83.0,83.0,104.48
+Homepage,desktop,13016,7043.0,8929.9,13848.13
+Homepage,mobile,6720,4009.68,9686.6,55049.08
+Homepage,smart tv,10,14.0,14.0,14.0
+Homepage,tablet,653,739.4,994.94,1775.63
+Press releases,desktop,4004,1056.0,1402.58,2942.75
+Press releases,mobile,1072,445.0,486.0,527.01
+Press releases,smart tv,5,27.44,27.72,27.94
+Press releases,tablet,94,42.0,42.0,42.0
+Product of USA,desktop,217,529.28,938.72,2540.78
+Product of USA,mobile,151,736.0,1000.0,1633.6
+Product of USA,tablet,15,26.04,27.02,27.8
+Radio,desktop,7303,24652.0,41117.11,148280.99
+Radio,mobile,950,1244.75,2088.74,4588.59
+Radio,tablet,2,14.0,14.0,14.0
+Veterans,desktop,56,165.6,173.3,179.46
+Veterans,mobile,63,1816.5,2165.25,2444.25
+Veterans,tablet,9,90.36,93.68,96.34
